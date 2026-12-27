@@ -74,7 +74,7 @@
   ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "18E4"}, "freq": 1,
   "signals": [
-    {"id": "MITO_PARTICULATE_FILTER_CHARGE", "path": "Engine", "fmt": { "len": 16, "max": 99.999856, "mul": 0.0015259, "unit": "percent" }, "name": "Particulate filter charge"}
+    {"id": "MITO_PARTICULATE_FILTER_CHARGE", "path": "Engine", "fmt": { "len": 16, "max": 99.9999, "mul": 0.0015259, "unit": "percent" }, "name": "Particulate filter charge"}
   ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1900"}, "freq": 1,
   "signals": [
@@ -138,7 +138,7 @@
   ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "380B"}, "freq": 1,
   "signals": [
-    {"id": "MITO_PARTICULATE_FILTER_REGEN", "path": "Engine", "fmt": { "len": 16, "max": 99.999856, "mul": 0.0015259, "unit": "percent" }, "name": "Particulate filter regen"}
+    {"id": "MITO_PARTICULATE_FILTER_REGEN", "path": "Engine", "fmt": { "len": 16, "max": 99.9999, "mul": 0.0015259, "unit": "percent" }, "name": "Particulate filter regen"}
   ]}
 ]
 }
